@@ -1,0 +1,6 @@
+[deps]
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+SparseInverse = "13059328-954e-48f7-8cfe-ea8b1ea5e582"
+
+[sources]
+SparseInverse = {path = ".."}
