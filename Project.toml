@@ -1,9 +1,21 @@
 name = "SparseInverse"
 uuid = "13059328-954e-48f7-8cfe-ea8b1ea5e582"
-authors = ["Thomas Leveringhaus"]
 version = "0.1.0"
+authors = ["Thomas Leveringhaus"]
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+SparseInverse_jll = "bdd6934c-dbfd-4444-9000-b485d39c33b3"
+
+[sources]
+SparseInverse_jll = {path = "C:/Repositories/SparseInverse_jll"}
 
 [compat]
+LinearAlgebra = "1"
+SparseArrays = "1"
+SparseInverse_jll = "0.1"
+Test = "1"
 julia = "1.10"
 
 [extras]
