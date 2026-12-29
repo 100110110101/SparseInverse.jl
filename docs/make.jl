@@ -19,5 +19,5 @@ makedocs(;
 
 deploydocs(;
     repo="github.com/100110110101/SparseInverse.jl",
-    devbranch="master",
+    devbranch="main",
 )
