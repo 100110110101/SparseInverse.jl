@@ -1,10 +1,18 @@
 module SparseInverse
 
-using SparseInverse_jll
+using Artifacts
+using Libdl
 using SparseArrays
 using LinearAlgebra
 
+const libsparseinv = joinpath(
+    artifact"SparseInverse",
+    Sys.iswindows() ? "bin" : "lib",
+    "libsparseinv." * Libdl.dlext,
+)
+
 export sparseinv_sym
+
 
 """
     sparseinv_sym(L::SparseMatrixCSC{<:Real, <:Integer}, d::AbstractVector{<:Real}) -> SparseMatrixCSC{Float64, Int}

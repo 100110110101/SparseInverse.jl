@@ -1,0 +1,33 @@
+[[SparseInverse]]
+arch = "x86_64"
+git-tree-sha1 = "70eadfbdc7806ffc00d46ab2273140ce5797d7bc"
+libc = "glibc"
+os = "linux"
+
+    [[SparseInverse.download]]
+    sha256 = "40e3a9d48c1078fdb5a8e0b24e2ac72363cf6c3410fe4407252c05b98c2d3bda"
+    url = "https://github.com/100110110101/SparseInverse/releases/download/v0.1.0/SparseInverse.v0.1.0.x86_64-linux-gnu.tar.gz"
+[[SparseInverse]]
+arch = "x86_64"
+git-tree-sha1 = "852f80ef519efc0cde514918a18c776c18c4e9c0"
+os = "windows"
+
+    [[SparseInverse.download]]
+    sha256 = "a1847486fa8921cb167a800a2f65bb4e395bf6c3f9b3e7b2015df938196a89d7"
+    url = "https://github.com/100110110101/SparseInverse/releases/download/v0.1.0/SparseInverse.v0.1.0.x86_64-w64-mingw32.tar.gz"
+[[SparseInverse]]
+arch = "x86_64"
+git-tree-sha1 = "8295239f8269465100d606b2c9220536cc119e4b"
+os = "macos"
+
+    [[SparseInverse.download]]
+    sha256 = "17a414276634bf848e631f518adf781707139a84811620ec74efbcc34437a313"
+    url = "https://github.com/100110110101/SparseInverse/releases/download/v0.1.0/SparseInverse.v0.1.0.x86_64-apple-darwin.tar.gz"
+[[SparseInverse]]
+arch = "aarch64"
+git-tree-sha1 = "baed406bc40c8e3e38e6f53f8ccba6f60ce7f7c1"
+os = "macos"
+
+    [[SparseInverse.download]]
+    sha256 = "353df698ccd601e9b7382c93c85bbd45f80de51c79bc64485cf1536930c9e14f"
+    url = "https://github.com/100110110101/SparseInverse/releases/download/v0.1.0/SparseInverse.v0.1.0.aarch64-apple-darwin.tar.gz"
